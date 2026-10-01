@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMC</title> 
+    <link rel="shortcut icon" href="imc.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>ÍNDICE DE MASSA CORPORAL</h1></header>
+   <section>
+        <div>
+          Qual a sua altura? <input type="number" name="altura" id="alt" placeholder="altura">
+          <p> Qual o seu peso? <input type="number" name="peso" id="peso" placeholder="peso"></p>
+          <strong><input type="button" value="verificar" onclick="verificar()" id="butao"></strong>
+        </div>
+
+        <div id="res">
+            Resultado aqui...
+        </div>
+   </section>
+   
+   <footer>&copy; Dev Saymon</footer>
+    
+   <script src="imc.js"></script>
+</body>
+</html>
