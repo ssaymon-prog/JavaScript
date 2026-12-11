@@ -51,4 +51,3 @@ function verificar() {
     res.appendChild(img);
 }
 
-// JAVA SCRIPT TOTTALMENTE BASED QUEIXO QUADRADO.

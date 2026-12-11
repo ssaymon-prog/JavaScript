@@ -1,7 +1,8 @@
-let senhaC =1234
-let senha = prompt('Digite sua senha: ')
+let senhaC = 1234;
+let senha = prompt('Digite sua senha: ');
 
-while(senha == senhaC){
-    console.log('Entrou')
-   co
+if(senha == senhaC){
+    console.log('Entrou');
+} else {
+    console.log('Senha incorreta!');
 }
